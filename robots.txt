@@ -53,3 +53,4 @@ Sitemap: https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/mallow-cage-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/cheekstash-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/fleecy-heights-site/sitemap.xml
+Sitemap: https://nguyenvanlamm.github.io/holtbound-site/sitemap.xml
