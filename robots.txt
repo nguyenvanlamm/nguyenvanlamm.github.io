@@ -58,3 +58,4 @@ Sitemap: https://nguyenvanlamm.github.io/raising-isles-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/rambutan-row-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/tug-of-oak-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/dumpling-tortoise-site/sitemap.xml
+Sitemap: https://nguyenvanlamm.github.io/bowerbird-finds-site/sitemap.xml
