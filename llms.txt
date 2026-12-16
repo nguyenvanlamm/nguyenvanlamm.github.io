@@ -60,3 +60,4 @@
 - [Bowerbird Finds](https://nguyenvanlamm.github.io/bowerbird-finds-site/llms.txt): a calm logic puzzle for iPhone where bowerbirds in a fig tree each collect finds by their own taste, and a find that suits two birds goes to whoever lands first, so the order you send them in is the puzzle, coming soon
 - [Steepside](https://nguyenvanlamm.github.io/steepside-site/llms.txt): a calm tea-estate sort puzzle where tea slides downhill to a matching pile, coming soon
 - [Leafspun](https://nguyenvanlamm.github.io/leafspun-site/llms.txt): a silkworm puzzle for iPhone where you drag a worm by either end and feed it leaves until it is exactly as long as its straw nest, coming soon
+- [Boughwise](https://nguyenvanlamm.github.io/boughwise-site/llms.txt): a 3D bonsai puzzle for iPhone where you turn the tree and draw one straight line, and the cut takes the overgrown shoots at every depth until a trunk, branch or leaf cushion stops the blade, coming soon
