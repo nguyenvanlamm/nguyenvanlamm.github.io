@@ -61,3 +61,4 @@
 - [Steepside](https://nguyenvanlamm.github.io/steepside-site/llms.txt): a calm tea-estate sort puzzle where tea slides downhill to a matching pile, coming soon
 - [Leafspun](https://nguyenvanlamm.github.io/leafspun-site/llms.txt): a silkworm puzzle for iPhone where you drag a worm by either end and feed it leaves until it is exactly as long as its straw nest, coming soon
 - [Boughwise](https://nguyenvanlamm.github.io/boughwise-site/llms.txt): a 3D bonsai puzzle for iPhone where you turn the tree and draw one straight line, and the cut takes the overgrown shoots at every depth until a trunk, branch or leaf cushion stops the blade, coming soon
+- [Chalkwaddle](https://nguyenvanlamm.github.io/chalkwaddle-site/llms.txt): a line-drawing puzzle for iPhone where ducks waddle along chalk lines in a schoolyard, and every duck leaves its color on the line for the next one to pick up, so whoever walks first decides who gets home, coming soon
