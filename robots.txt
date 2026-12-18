@@ -63,3 +63,4 @@ Sitemap: https://nguyenvanlamm.github.io/steepside-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/leafspun-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/boughwise-site/sitemap.xml
 Sitemap: https://nguyenvanlamm.github.io/chalkwaddle-site/sitemap.xml
+Sitemap: https://nguyenvanlamm.github.io/wakeskip-site/sitemap.xml
